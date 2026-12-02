@@ -1,0 +1,22 @@
+{
+  "name": "nestjs-enterprise",
+  "version": "0.1.0",
+  "entry": "README.md",
+  "kind": "backend",
+  "description": "Production-grade NestJS backend: modular monolith, layered modules, validated config, structured logging, problem-details errors, CLS transactions, outbox, auth and permissions, tests with Testcontainers, Docker and CI",
+  "layers": [
+    "backend",
+    "api",
+    "data",
+    "infra"
+  ],
+  "stack": [
+    "TypeScript",
+    "NestJS",
+    "PostgreSQL",
+    "Prisma or Drizzle"
+  ],
+  "reference": "Patterns from nestjs/nest samples, Sairyss/domain-driven-hexagon, brocoders/nestjs-boilerplate, Papooch/nestjs-cls (no code copied)",
+  "license": "MIT",
+  "origin": "Hashtag AI (original content)"
+}
